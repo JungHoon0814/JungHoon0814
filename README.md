@@ -1,30 +1,36 @@
-# Ethan Kim (김정훈)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <img src="assets/banner-light.svg" alt="Ethan Kim. Full-stack and machine learning engineer in Korea, UTC+9. Full CPU test time 9.0 to 4.6 minutes, spread between cores 9.35% to 2.6%, 3 of 3 outside lab targets met, 32 days of collection without a break." width="100%">
+</picture>
 
-Engineer in Korea (UTC+9). I build measurement software and ML systems, and I usually end up doing the whole thing: collecting the data, the model, the server and the screens.
+I build measurement software and ML systems, and I usually end up doing the whole thing: collecting the data, the model, the server and the screens. Open to remote work in backend, ML platform or customer-facing engineering.
 
-Open to remote work in backend, ML platform or customer-facing engineering.
+<br>
 
-## Recent work
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/deepspec-dark.svg">
+  <img src="assets/deepspec-light.svg" alt="DeepSpec Auto. Full test time went from 9.0 to 4.6 minutes and spread between cores from 9.35% to 2.6%, measured on one desktop PC." width="100%">
+</picture>
 
-**DeepSpec Auto** · Soulphos, 2023–2026
+Readings for the same CPU used to change from one run to the next. I rebuilt the measurement (fixed workload, one physical core at a time, real clock readings). Later I took the engine to Linux and Arm. `C++` `Python`
 
-A CPU diagnostic for Windows. Readings for the same CPU used to change from one run to the next. I rebuilt the measurement (fixed workload, one physical core at a time, real clock readings) and the full test went from 9.0 to 4.6 minutes, with core-to-core spread down from 9.35% to 2.6%. Those numbers are from a single desktop PC. Later I took the engine to Linux and Arm.
+<br>
 
-C++, Python
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/drive-dark.svg">
+  <img src="assets/drive-light.svg" alt="Drive failure prediction. 3 of 3 project targets met in the outside lab test. AUC is 0.976 on unseen drives and 0.756 on dates after training." width="100%">
+</picture>
 
-**Drive failure prediction** · DexOn, 2025–2026
+I wrote the collection agent, the ingest server, the models and the alerting, and took it through a test at an outside lab. The part I always mention: 0.756 is the number closer to real use, and an ensemble did not beat plain XGBoost. `Python` `XGBoost` `LSTM` `FastAPI` `TimescaleDB`
 
-Predicts drive failure and remaining life. I wrote the collection agent, the ingest server, the models and the alerting, trained on about 327,000 public drive records, and took it through a test at an outside lab, where it met all 3 project targets.
+<br>
 
-The part I always mention: AUC is 0.976 on drives the model has not seen, but 0.756 on dates after training. The second is closer to real use. An ensemble did not beat plain XGBoost either.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/mao-dark.svg">
+  <img src="assets/mao-light.svg" alt="MAO Studio. A request passes a document check and a billing check before it runs on a subscription." width="100%">
+</picture>
 
-Python, XGBoost, LSTM, FastAPI, TimescaleDB
-
-**MAO Studio** · personal, since Sep 2026
-
-A desktop app for running Claude Code, Codex and similar tools on subscriptions I already pay for. It has two hard rules. A run that would be billed to a paid API does not start, and a document marked as private is only read by a model on my PC. The rules and the structure are mine. A lot of the code was written with AI coding tools. The repository is private for now.
-
-Python, FastAPI, Tauri 2, React, SQLite
+The rules and the structure are mine. A lot of the code was written with AI coding tools. The repository is private for now. `Python` `FastAPI` `Tauri 2` `React` `SQLite`
 
 ## Public code
 
