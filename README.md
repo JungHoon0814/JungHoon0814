@@ -1,54 +1,79 @@
-# JungHoon Kim (Ethan)
+# Ethan Kim (김정훈)
 
-서울 기반 풀스택 엔지니어. Dexon 운영 중.
-프론트엔드에서 시작했고, 지금은 필요하면 인프라까지 내려감.
+**Full-stack and machine learning engineer · Korea, UTC+9**
 
-Based in Seoul. Running Dexon.
-Started in frontend, now I go wherever the problem is — backend, infra, AI, doesn't matter.
+Before I write the code, I work out who will use it, where it has to run and what it will cost.
+For three years I have built CPU diagnostic software and a drive failure prediction system, from data collection to models, servers and screens.
+
+## What I check when building a product
+
+| | |
+|---|---|
+| **Who uses it** | A 9-minute test is hard to use on site. I cut a CPU diagnostic's test to 4.6 minutes and split it into quick and precise modes. |
+| **Whether the number holds** | My failure model scores AUC 0.976 on unseen drives and 0.756 on dates after training. Real use looks like the second, so I show both. |
+| **Where it runs** | Closed networks, PCs with antivirus running, Windows, Linux and Arm. I plan for these before the first screen exists. |
+| **Cost and upkeep** | My own AI tool stops a run before it can be billed to a paid API. I also write the plans, reports and handover documents that keep a product alive. |
+
+## Work
+
+### DeepSpec Auto · Soulphos, 2023–2026 · development team lead
+A Windows program that diagnoses CPU performance. The same CPU gave different readings from run to run, so I redesigned the measurement: a fixed amount of work, pinned to each physical core, timed against the real clock.
+
+- Full test time: **9.0 → 4.6 min**
+- Spread between cores (CV): **9.35% → 2.6%** (one desktop PC)
+- Also runs on Linux and Arm, checked on a 32-core server and Jetson boards
+
+`C++` `Python` `Windows` `Linux`
+
+### Drive failure prediction · DexOn, 2025–2026 · head of the lead company, hands-on development
+Companies find out a drive is failing when it fails. I built and connected a collection agent, an ingest server, XGBoost and LSTM models and alerts, and took the system through a test by an outside lab.
+
+- Trained on about **327,000** public drive records
+- **3 of 3** project targets met in the outside lab test
+- **32 days** of collection without a break on 11 drives, 0.015% errors
+- AUC **0.976** on unseen drives, **0.756** on dates after training. An ensemble did not beat XGBoost on its own.
+
+`XGBoost` `LSTM` `FastAPI` `TimescaleDB` `Zabbix` `Grafana`
+
+### MAO Studio · personal project, since Sep 2026
+A desktop app that runs AI coding tools such as Claude Code and Codex on the subscriptions I already have. It follows two rules: a run that would be billed to a paid API is stopped before it starts, and a document that must not leave the PC is read by a model on the PC. I decided the rules and the structure, and much of the code was written with AI coding tools.
+
+`Python` `FastAPI` `Tauri 2` `React` `SQLite`
+
+## Code you can read here
+
+Most of my recent work lives in company or private repositories. These are public:
+
+- [openusage-windows](https://github.com/JungHoon0814/openusage-windows): my Windows fork of an open-source usage meter for AI subscriptions, with added services and fixes to the limit calculation
+- [nonotion](https://github.com/JungHoon0814/nonotion): a collaborative notes tool built with Next.js, Prisma and PostgreSQL
+- [DearJ](https://github.com/JungHoon0814/DearJ), [Far-Away-Home](https://github.com/JungHoon0814/Far-Away-Home), [Bookpale](https://github.com/JungHoon0814/Bookpale): team projects from 2023, kept as they were
+
+## Working with me
+
+I am looking for a remote role in backend, ML platform or customer-facing engineering. I work from Korea (UTC+9), which is the same working day as Japan, and my morning overlaps the afternoon on the US West Coast.
 
 ---
 
-## 만든 것들 / Projects
+<details>
+<summary>한국어</summary>
 
-**Forge** — Tauri + React 기반 로컬 LLM 데스크톱 앱. 외부 API 안 쓰고 로컬에서 모델 돌림.
+**풀스택·머신러닝 엔지니어 · 한국, UTC+9**
 
-**DeepSpec AI** — GPU/NPU 성능 평가 시스템. PIPS(CPU 모니터링 도구)에서 확장.
-macOS에서 Linux x86_64 타겟 Docker 크로스컴파일 파이프라인 직접 구축.
+코드를 짜기 전에, 누가 어디서 얼마를 들여 쓸지부터 따져 봅니다. 3년 동안 CPU 진단 소프트웨어와 저장장치 고장 예측 시스템을 데이터 수집부터 모델, 서버, 화면까지 만들었습니다.
 
-**Ambion** — 개발자용 앰비언트 사운드 + 포커스 타이머 SaaS.
-Tone.js 실시간 합성, IndexedDB 오프라인 우선, PWA.
+**제품을 만들 때 따지는 네 가지**
 
-**Nonotion** — Notion 대안 협업 도구. Next.js 15, Prisma, PostgreSQL.
-Google OAuth, 역할 권한, Docker 배포.
+- **누가 쓰는가:** 검사가 9분 걸리면 현장에서 쓰기 어렵습니다. CPU 진단의 측정 시간을 4.6분으로 줄이고 빠른 검사와 정밀 검사를 나눴습니다.
+- **숫자가 버티는가:** 고장 예측 모델은 처음 보는 드라이브에서 AUC 0.976, 학습 이후 시점에서 0.756입니다. 실제 운영은 뒤쪽에 가까워서 두 값을 함께 밝힙니다.
+- **어디서 돌아가는가:** 인터넷이 막힌 사내망, 백신이 도는 PC, Windows와 Linux와 Arm. 첫 화면을 만들기 전에 먼저 따집니다.
+- **돈과 운영:** 직접 쓰는 AI 도구는 유료 API로 청구될 실행을 시작하기 전에 막습니다. 제품이 계속 돌아가게 하는 계획서, 보고서, 인수인계 문서도 직접 씁니다.
 
----
+**작업**
 
-## 기술 스택 / Stack
+- **DeepSpec Auto** (솔포스, 2023–2026, 개발팀장): 측정 방식을 다시 설계해 전체 측정 시간을 9.0분에서 4.6분으로, 코어별 편차를 9.35%에서 2.6%로 줄였습니다 (데스크톱 PC 한 대 기준).
+- **저장장치 고장 예측** (덱스온, 2025–2026, 주관기관 대표·개발 실무): 수집 에이전트부터 서버, 모델, 경보까지 만들고 연결했습니다. 외부 시험기관 시험에서 과제 목표 3개를 모두 충족했습니다.
+- **MAO Studio** (개인 프로젝트, 2026.09–): 구독 중인 AI 코딩 도구를 한 화면에서 쓰는 데스크톱 앱입니다. 규칙과 구조는 직접 정했고, 코드의 상당 부분은 AI 코딩 도구로 작성했습니다.
 
-```
-Frontend    React, TypeScript, Next.js, Tailwind, Tauri
-Backend     Node.js, Express, Prisma, Drizzle ORM
-DB          PostgreSQL, SQLite, Supabase, IndexedDB
-Infra       Docker, Linux, CI/CD, Tailscale
-AI          LangChain, Local LLM, TensorFlow, PyTorch
-Etc         Unity, Python
-```
+원격으로 일할 백엔드, ML 플랫폼, 고객 대면 엔지니어링 자리를 찾고 있습니다.
 
----
-
-## 그 외 / Context
-
-Dexon이라는 이름으로 개인 사업 운영 중. AI 인프라 평가, SaaS 제품 개발.
-이전에는 B2G 정부 과제에서 PM 겸 개발 역할.
-
-개발 환경은 Mac(M3 Max) + Windows + Linux 세 대.
-AI 도구(Claude Code, Cursor)는 일상적으로 씀. 쓰되, 검증함.
-
-KR/JP/US 포지션에 관심 있음.
-
----
-
-<div align="center">
-<img height="150" src="https://github-readme-stats.vercel.app/api?username=JungHoon0814&show_icons=true&hide_border=true&title_color=58a6ff&text_color=8b949e&icon_color=58a6ff&bg_color=00000000&include_all_commits=true&count_private=true" />
-<img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JungHoon0814&layout=compact&hide_border=true&title_color=58a6ff&text_color=8b949e&bg_color=00000000&langs_count=6" />
-</div>
+</details>
