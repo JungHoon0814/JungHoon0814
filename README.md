@@ -1,51 +1,47 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img src="assets/banner-light.svg" alt="Ethan Kim. Full-stack and machine learning engineer in Korea, UTC+9. Full CPU test time 9.0 to 4.6 minutes, spread between cores 9.35% to 2.6%, 3 of 3 outside lab targets met, 32 days of collection without a break." width="100%">
+  <img src="assets/banner-light.svg" alt="Hi, I am Ethan Kim (김정훈), a full-stack and machine learning engineer in Korea, UTC+9, open to remote roles in backend, ML platform or customer-facing engineering." width="100%">
 </picture>
 
-I build measurement software and ML systems, and I usually end up doing the whole thing: collecting the data, the model, the server and the screens. Open to remote work in backend, ML platform or customer-facing engineering.
+## About me
 
-<br>
+I studied nondestructive testing, then moved to software in 2021. Since 2023 I have led development of a CPU diagnostic product at Soulphos, and in 2025 I started my own company, DexOn, to build a drive failure prediction system.
+
+- I usually do the whole thing myself: collecting the data, the model, the server and the screens.
+- I like the unglamorous parts. Getting a measurement to read the same twice, or checking a model on the kind of data it will really meet.
+- I use AI coding tools every day, and I check what they write.
+- I write the documents too: plans, reports, handover manuals.
+- I am looking for a remote role with a team in Korea, Japan or the US.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/deepspec-dark.svg">
-  <img src="assets/deepspec-light.svg" alt="DeepSpec Auto. Full test time went from 9.0 to 4.6 minutes and spread between cores from 9.35% to 2.6%, measured on one desktop PC." width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/journey-dark.svg">
+  <img src="assets/journey-light.svg" alt="How I got here. 2016 associate degree in nondestructive testing. 2021 moved to software at Code States. 2022 Elice AI track. 2023 Soulphos, development team lead. 2025 DexOn, head of company." width="100%">
 </picture>
-
-Readings for the same CPU used to change from one run to the next. I rebuilt the measurement (fixed workload, one physical core at a time, real clock readings). Later I took the engine to Linux and Arm. `C++` `Python`
-
-<br>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/drive-dark.svg">
-  <img src="assets/drive-light.svg" alt="Drive failure prediction. 3 of 3 project targets met in the outside lab test. AUC is 0.976 on unseen drives and 0.756 on dates after training." width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
+  <img src="assets/stack-light.svg" alt="What I work with. Languages: TypeScript, Python, C++, Rust. Web and apps: React, Node.js, FastAPI, Tauri, Electron. Data and ML: PostgreSQL, TimescaleDB, SQLite, XGBoost, PyTorch. Running it: Docker, Linux, Windows, Zabbix, Grafana." width="100%">
 </picture>
-
-I wrote the collection agent, the ingest server, the models and the alerting, and took it through a test at an outside lab. The part I always mention: 0.756 is the number closer to real use, and an ensemble did not beat plain XGBoost. `Python` `XGBoost` `LSTM` `FastAPI` `TimescaleDB`
-
-<br>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/mao-dark.svg">
-  <img src="assets/mao-light.svg" alt="MAO Studio. A request passes a document check and a billing check before it runs on a subscription." width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/work-dark.svg">
+  <img src="assets/work-light.svg" alt="What I have been building. DeepSpec Auto, a CPU diagnostic at Soulphos: full test time 9.0 to 4.6 minutes after I rebuilt the measurement. Drive failure prediction at DexOn: 3 of 3 targets met in an outside lab test. MAO Studio, a personal desktop app at v0.14: one app for the AI coding tools I already pay for." width="100%">
 </picture>
 
-The rules and the structure are mine. A lot of the code was written with AI coding tools. The repository is private for now. `Python` `FastAPI` `Tauri 2` `React` `SQLite`
+## Code you can read here
 
-## Public code
-
-Most of the above sits in company or private repositories. What you can read here:
+Most of my recent work sits in company or private repositories. These are public:
 
 - [openusage-windows](https://github.com/JungHoon0814/openusage-windows), my Windows fork of an open-source usage meter for AI subscriptions
 - [nonotion](https://github.com/JungHoon0814/nonotion), a notes tool with Next.js, Prisma and PostgreSQL
 - [DearJ](https://github.com/JungHoon0814/DearJ), [Far-Away-Home](https://github.com/JungHoon0814/Far-Away-Home) and [Bookpale](https://github.com/JungHoon0814/Bookpale), team projects from 2023, left as they were
 
-## 한국어
+## 한국어 소개
 
-한국에서 일하는 엔지니어입니다. 측정 소프트웨어와 머신러닝 시스템을 만들고, 보통 데이터 수집부터 모델, 서버, 화면까지 직접 합니다.
+비파괴공학을 전공했고 2021년에 소프트웨어로 옮겼습니다. 2023년부터 솔포스에서 CPU 진단 제품의 개발팀장을 맡았고, 2025년에는 덱스온을 세워 저장장치 고장 예측 시스템을 만들었습니다.
 
-- **DeepSpec Auto** (솔포스, 2023–2026): CPU 진단 프로그램의 측정 방식을 다시 만들었습니다. 전체 측정이 9.0분에서 4.6분으로, 코어별 편차가 9.35%에서 2.6%로 줄었습니다. PC 한 대에서 잰 값입니다.
-- **저장장치 고장 예측** (덱스온, 2025–2026): 수집 에이전트, 서버, 모델, 경보를 만들었고 외부 시험기관 시험에서 목표 3개를 모두 채웠습니다. AUC는 처음 보는 드라이브에서 0.976, 학습 이후 시점에서 0.756입니다.
-- **MAO Studio** (개인, 2026.09–): 구독 중인 AI 코딩 도구를 한 화면에서 쓰는 데스크톱 앱입니다. 규칙과 구조는 제가 정했고 코드는 AI 코딩 도구로 많이 썼습니다.
-
-원격으로 일할 자리를 찾고 있습니다.
+- 보통 데이터 수집부터 모델, 서버, 화면까지 직접 만듭니다.
+- 눈에 잘 안 띄는 일을 좋아합니다. 같은 걸 두 번 재도 같은 값이 나오게 하는 일, 모델을 실제로 만날 데이터로 다시 확인하는 일 같은 것들입니다.
+- AI 코딩 도구를 매일 쓰고, 쓴 결과는 확인합니다.
+- 계획서, 보고서, 인수인계 문서도 직접 씁니다.
+- 한국, 일본, 미국 팀과 원격으로 일할 자리를 찾고 있습니다.
