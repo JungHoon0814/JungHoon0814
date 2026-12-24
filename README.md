@@ -1,54 +1,45 @@
-# JungHoon Kim (Ethan)
+# Ethan Kim (김정훈)
 
-서울 기반 풀스택 엔지니어. Dexon 운영 중.
-프론트엔드에서 시작했고, 지금은 필요하면 인프라까지 내려감.
+Engineer in Korea (UTC+9). I build measurement software and ML systems, and I usually end up doing the whole thing: collecting the data, the model, the server and the screens.
 
-Based in Seoul. Running Dexon.
-Started in frontend, now I go wherever the problem is — backend, infra, AI, doesn't matter.
+Open to remote work in backend, ML platform or customer-facing engineering.
 
----
+## Recent work
 
-## 만든 것들 / Projects
+**DeepSpec Auto** · Soulphos, 2023–2026
 
-**Forge** — Tauri + React 기반 로컬 LLM 데스크톱 앱. 외부 API 안 쓰고 로컬에서 모델 돌림.
+A CPU diagnostic for Windows. Readings for the same CPU used to change from one run to the next. I rebuilt the measurement (fixed workload, one physical core at a time, real clock readings) and the full test went from 9.0 to 4.6 minutes, with core-to-core spread down from 9.35% to 2.6%. Those numbers are from a single desktop PC. Later I took the engine to Linux and Arm.
 
-**DeepSpec AI** — GPU/NPU 성능 평가 시스템. PIPS(CPU 모니터링 도구)에서 확장.
-macOS에서 Linux x86_64 타겟 Docker 크로스컴파일 파이프라인 직접 구축.
+C++, Python
 
-**Ambion** — 개발자용 앰비언트 사운드 + 포커스 타이머 SaaS.
-Tone.js 실시간 합성, IndexedDB 오프라인 우선, PWA.
+**Drive failure prediction** · DexOn, 2025–2026
 
-**Nonotion** — Notion 대안 협업 도구. Next.js 15, Prisma, PostgreSQL.
-Google OAuth, 역할 권한, Docker 배포.
+Predicts drive failure and remaining life. I wrote the collection agent, the ingest server, the models and the alerting, trained on about 327,000 public drive records, and took it through a test at an outside lab, where it met all 3 project targets.
 
----
+The part I always mention: AUC is 0.976 on drives the model has not seen, but 0.756 on dates after training. The second is closer to real use. An ensemble did not beat plain XGBoost either.
 
-## 기술 스택 / Stack
+Python, XGBoost, LSTM, FastAPI, TimescaleDB
 
-```
-Frontend    React, TypeScript, Next.js, Tailwind, Tauri
-Backend     Node.js, Express, Prisma, Drizzle ORM
-DB          PostgreSQL, SQLite, Supabase, IndexedDB
-Infra       Docker, Linux, CI/CD, Tailscale
-AI          LangChain, Local LLM, TensorFlow, PyTorch
-Etc         Unity, Python
-```
+**MAO Studio** · personal, since Sep 2026
 
----
+A desktop app for running Claude Code, Codex and similar tools on subscriptions I already pay for. It has two hard rules. A run that would be billed to a paid API does not start, and a document marked as private is only read by a model on my PC. The rules and the structure are mine. A lot of the code was written with AI coding tools. The repository is private for now.
 
-## 그 외 / Context
+Python, FastAPI, Tauri 2, React, SQLite
 
-Dexon이라는 이름으로 개인 사업 운영 중. AI 인프라 평가, SaaS 제품 개발.
-이전에는 B2G 정부 과제에서 PM 겸 개발 역할.
+## Public code
 
-개발 환경은 Mac(M3 Max) + Windows + Linux 세 대.
-AI 도구(Claude Code, Cursor)는 일상적으로 씀. 쓰되, 검증함.
+Most of the above sits in company or private repositories. What you can read here:
 
-KR/JP/US 포지션에 관심 있음.
+- [openusage-windows](https://github.com/JungHoon0814/openusage-windows), my Windows fork of an open-source usage meter for AI subscriptions
+- [nonotion](https://github.com/JungHoon0814/nonotion), a notes tool with Next.js, Prisma and PostgreSQL
+- [DearJ](https://github.com/JungHoon0814/DearJ), [Far-Away-Home](https://github.com/JungHoon0814/Far-Away-Home) and [Bookpale](https://github.com/JungHoon0814/Bookpale), team projects from 2023, left as they were
 
----
+## 한국어
 
-<div align="center">
-<img height="150" src="https://github-readme-stats.vercel.app/api?username=JungHoon0814&show_icons=true&hide_border=true&title_color=58a6ff&text_color=8b949e&icon_color=58a6ff&bg_color=00000000&include_all_commits=true&count_private=true" />
-<img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JungHoon0814&layout=compact&hide_border=true&title_color=58a6ff&text_color=8b949e&bg_color=00000000&langs_count=6" />
-</div>
+한국에서 일하는 엔지니어입니다. 측정 소프트웨어와 머신러닝 시스템을 만들고, 보통 데이터 수집부터 모델, 서버, 화면까지 직접 합니다.
+
+- **DeepSpec Auto** (솔포스, 2023–2026): CPU 진단 프로그램의 측정 방식을 다시 만들었습니다. 전체 측정이 9.0분에서 4.6분으로, 코어별 편차가 9.35%에서 2.6%로 줄었습니다. PC 한 대에서 잰 값입니다.
+- **저장장치 고장 예측** (덱스온, 2025–2026): 수집 에이전트, 서버, 모델, 경보를 만들었고 외부 시험기관 시험에서 목표 3개를 모두 채웠습니다. AUC는 처음 보는 드라이브에서 0.976, 학습 이후 시점에서 0.756입니다.
+- **MAO Studio** (개인, 2026.09–): 구독 중인 AI 코딩 도구를 한 화면에서 쓰는 데스크톱 앱입니다. 규칙과 구조는 제가 정했고 코드는 AI 코딩 도구로 많이 썼습니다.
+
+원격으로 일할 자리를 찾고 있습니다.
