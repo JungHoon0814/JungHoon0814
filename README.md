@@ -1,45 +1,49 @@
-# Ethan Kim (김정훈)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <img src="assets/banner-light.svg" alt="Hi, I am Ethan Kim (김정훈), an engineer in Korea (UTC+9) who plans, designs, builds and runs the product. Full-stack, machine learning, founder. Open to remote roles." width="100%">
+</picture>
 
-Engineer in Korea (UTC+9). I build measurement software and ML systems, and I usually end up doing the whole thing: collecting the data, the model, the server and the screens.
+I am the kind of engineer who ends up doing the whole product. I led development of a CPU diagnostic at Soulphos for three years, then started my own company, DexOn, to build a drive failure prediction system. On the side I keep making tools I want to use myself.
 
-Open to remote work in backend, ML platform or customer-facing engineering.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/roles-dark.svg">
+  <img src="assets/roles-light.svg" alt="What I do on a product. Plan: requirements, user flows, schedules. Design: screens and flows before code. Build: C++, Python, TypeScript, Rust. Measure and model: benchmarks, data pipelines, ML. Ship and run: Docker, deploys, backups, monitoring. Explain and fund: reports, manuals, investor decks, a KRW 267M government R&D project." width="100%">
+</picture>
 
-## Recent work
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/made-dark.svg">
+  <img src="assets/made-light.svg" alt="Things I have made: DeepSpec Auto, drive failure prediction, prognix, MAO Studio, KDIR, Scribe, Token HUD and a used-IT marketplace built with a university." width="100%">
+</picture>
 
-**DeepSpec Auto** · Soulphos, 2023–2026
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/rules-dark.svg">
+  <img src="assets/rules-light.svg" alt="Rules I build by. No surprise bills: if a run would cost extra, it does not start. Fail closed: when a check cannot be made, stop instead of guessing. Measure before building: look at the real data first. Show the real number: 0.976 looks better, 0.756 is closer to real use, so both go on the page." width="100%">
+</picture>
 
-A CPU diagnostic for Windows. Readings for the same CPU used to change from one run to the next. I rebuilt the measurement (fixed workload, one physical core at a time, real clock readings) and the full test went from 9.0 to 4.6 minutes, with core-to-core spread down from 9.35% to 2.6%. Those numbers are from a single desktop PC. Later I took the engine to Linux and Arm.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/journey-dark.svg">
+  <img src="assets/journey-light.svg" alt="How I got here. 2016 associate degree in nondestructive testing. 2021 moved to software at Code States. 2022 Elice AI track. 2023 Soulphos, development team lead. 2025 DexOn, head of company." width="100%">
+</picture>
 
-C++, Python
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
+  <img src="assets/stack-light.svg" alt="What I work with. Languages: TypeScript, Python, C++, Rust. Web and apps: React, Node.js, FastAPI, Tauri, Electron. Data and ML: PostgreSQL, TimescaleDB, SQLite, XGBoost, PyTorch. Running it: Docker, Linux, Windows, Zabbix, Grafana." width="100%">
+</picture>
 
-**Drive failure prediction** · DexOn, 2025–2026
+## Code you can read here
 
-Predicts drive failure and remaining life. I wrote the collection agent, the ingest server, the models and the alerting, trained on about 327,000 public drive records, and took it through a test at an outside lab, where it met all 3 project targets.
-
-The part I always mention: AUC is 0.976 on drives the model has not seen, but 0.756 on dates after training. The second is closer to real use. An ensemble did not beat plain XGBoost either.
-
-Python, XGBoost, LSTM, FastAPI, TimescaleDB
-
-**MAO Studio** · personal, since Sep 2026
-
-A desktop app for running Claude Code, Codex and similar tools on subscriptions I already pay for. It has two hard rules. A run that would be billed to a paid API does not start, and a document marked as private is only read by a model on my PC. The rules and the structure are mine. A lot of the code was written with AI coding tools. The repository is private for now.
-
-Python, FastAPI, Tauri 2, React, SQLite
-
-## Public code
-
-Most of the above sits in company or private repositories. What you can read here:
+Most of what is above sits in company or private repositories. These are public:
 
 - [openusage-windows](https://github.com/JungHoon0814/openusage-windows), my Windows fork of an open-source usage meter for AI subscriptions
 - [nonotion](https://github.com/JungHoon0814/nonotion), a notes tool with Next.js, Prisma and PostgreSQL
 - [DearJ](https://github.com/JungHoon0814/DearJ), [Far-Away-Home](https://github.com/JungHoon0814/Far-Away-Home) and [Bookpale](https://github.com/JungHoon0814/Bookpale), team projects from 2023, left as they were
 
-## 한국어
+## 한국어 소개
 
-한국에서 일하는 엔지니어입니다. 측정 소프트웨어와 머신러닝 시스템을 만들고, 보통 데이터 수집부터 모델, 서버, 화면까지 직접 합니다.
+제품 하나를 처음부터 끝까지 맡는 엔지니어입니다. 솔포스에서 3년 동안 CPU 진단 제품의 개발팀장을 했고, 덱스온을 세워 저장장치 고장 예측 시스템을 만들었습니다. 틈틈이 제가 쓰고 싶은 도구를 직접 만듭니다.
 
-- **DeepSpec Auto** (솔포스, 2023–2026): CPU 진단 프로그램의 측정 방식을 다시 만들었습니다. 전체 측정이 9.0분에서 4.6분으로, 코어별 편차가 9.35%에서 2.6%로 줄었습니다. PC 한 대에서 잰 값입니다.
-- **저장장치 고장 예측** (덱스온, 2025–2026): 수집 에이전트, 서버, 모델, 경보를 만들었고 외부 시험기관 시험에서 목표 3개를 모두 채웠습니다. AUC는 처음 보는 드라이브에서 0.976, 학습 이후 시점에서 0.756입니다.
-- **MAO Studio** (개인, 2026.09–): 구독 중인 AI 코딩 도구를 한 화면에서 쓰는 데스크톱 앱입니다. 규칙과 구조는 제가 정했고 코드는 AI 코딩 도구로 많이 썼습니다.
+- **하는 일:** 기획, 화면 설계, 개발, 측정과 모델, 배포와 운영, 보고서와 발표자료까지 직접 해 봤습니다.
+- **만든 것:** DeepSpec Auto, 저장장치 고장 예측, prognix, MAO Studio, KDIR, Scribe, Token HUD, 중고 IT 기기 안심거래 플랫폼.
+- **지키는 원칙:** 추가 비용이 나갈 실행은 시작하지 않는다. 확인할 수 없으면 추측하지 않고 멈춘다. 만들기 전에 먼저 잰다. 좋아 보이는 숫자보다 실제에 가까운 숫자를 함께 적는다.
 
-원격으로 일할 자리를 찾고 있습니다.
+한국, 일본, 미국 팀과 원격으로 일할 자리를 찾고 있습니다.
