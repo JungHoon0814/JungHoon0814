@@ -1,45 +1,34 @@
-# Ethan Kim (김정훈)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
+  <img src="assets/banner-light.png" alt="Ethan Kim (김정훈). Full-stack and machine learning engineer, founder. I plan the product, design the screens, write the code and keep it running. Based in Korea, UTC+9. Open to remote roles." width="100%">
+</picture>
 
-Engineer in Korea (UTC+9). I build measurement software and ML systems, and I usually end up doing the whole thing: collecting the data, the model, the server and the screens.
+### Hi, I'm Ethan.
 
-Open to remote work in backend, ML platform or customer-facing engineering.
+I spent three years leading development of a CPU diagnostic product at Soulphos. Then I started my own company, DexOn, and built a system that predicts drive failures. The two screens above are tools I made on the side.
 
-## Recent work
+| | |
+| :-- | :-- |
+| **Now** | DexOn. Drive failure prediction, from data collection to the model, server and screens. |
+| **Before** | Soulphos, development team lead. DeepSpec Auto, a CPU diagnostic product. |
+| **On the side** | prognix (PC and server fleet dashboard), MAO Studio (several AI models in one workspace), KDIR (file manager). |
+| **I use** | TypeScript, Python, C++, Rust. React, FastAPI, Tauri. PostgreSQL, XGBoost, PyTorch. Docker. |
+| **Looking for** | A remote role with a team in Korea, Japan or the US. |
 
-**DeepSpec Auto** · Soulphos, 2023–2026
+Most of this work lives in company or private repositories. Public ones: [openusage-windows](https://github.com/JungHoon0814/openusage-windows), [nonotion](https://github.com/JungHoon0814/nonotion), and team projects from 2023 ([DearJ](https://github.com/JungHoon0814/DearJ), [Far-Away-Home](https://github.com/JungHoon0814/Far-Away-Home), [Bookpale](https://github.com/JungHoon0814/Bookpale)).
 
-A CPU diagnostic for Windows. Readings for the same CPU used to change from one run to the next. I rebuilt the measurement (fixed workload, one physical core at a time, real clock readings) and the full test went from 9.0 to 4.6 minutes, with core-to-core spread down from 9.35% to 2.6%. Those numbers are from a single desktop PC. Later I took the engine to Linux and Arm.
+<details>
+<summary>한국어</summary>
 
-C++, Python
+<br>
 
-**Drive failure prediction** · DexOn, 2025–2026
+솔포스에서 3년 동안 CPU 진단 제품의 개발팀장을 했습니다. 그 뒤 덱스온을 세워 저장장치 고장 예측 시스템을 만들었습니다. 위 그림의 두 화면은 틈틈이 직접 만든 도구입니다.
 
-Predicts drive failure and remaining life. I wrote the collection agent, the ingest server, the models and the alerting, trained on about 327,000 public drive records, and took the system through independent lab testing.
+| | |
+| :-- | :-- |
+| **지금** | 덱스온. 저장장치 고장 예측을 데이터 수집부터 모델, 서버, 화면까지. |
+| **이전** | 솔포스 개발팀장. CPU 진단 제품 DeepSpec Auto. |
+| **틈틈이** | prognix (PC·서버 현황판), MAO Studio (여러 AI 모델을 한 작업 공간에서), KDIR (파일 관리자). |
+| **찾는 자리** | 한국, 일본, 미국 팀과 원격으로 일할 자리. |
 
-The part I always mention: AUC is 0.976 on drives the model has not seen, but 0.756 on dates after training. The second is closer to real use. An ensemble did not beat plain XGBoost either.
-
-Python, XGBoost, LSTM, FastAPI, TimescaleDB
-
-**MAO Studio** · personal, since Sep 2026
-
-A desktop app for running Claude Code, Codex and similar tools on subscriptions I already pay for. It has two hard rules. A run that would be billed to a paid API does not start, and a document marked as private is only read by a model on my PC. The rules and the structure are mine. A lot of the code was written with AI coding tools. The repository is private for now.
-
-Python, FastAPI, Tauri 2, React, SQLite
-
-## Public code
-
-Most of the above sits in company or private repositories. What you can read here:
-
-- [openusage-windows](https://github.com/JungHoon0814/openusage-windows), my Windows fork of an open-source usage meter for AI subscriptions
-- [nonotion](https://github.com/JungHoon0814/nonotion), a notes tool with Next.js, Prisma and PostgreSQL
-- [DearJ](https://github.com/JungHoon0814/DearJ), [Far-Away-Home](https://github.com/JungHoon0814/Far-Away-Home) and [Bookpale](https://github.com/JungHoon0814/Bookpale), team projects from 2023, left as they were
-
-## 한국어
-
-한국에서 일하는 엔지니어입니다. 측정 소프트웨어와 머신러닝 시스템을 만들고, 보통 데이터 수집부터 모델, 서버, 화면까지 직접 합니다.
-
-- **DeepSpec Auto** (솔포스, 2023–2026): CPU 진단 프로그램의 측정 방식을 다시 만들었습니다. 전체 측정이 9.0분에서 4.6분으로, 코어별 편차가 9.35%에서 2.6%로 줄었습니다. PC 한 대에서 잰 값입니다.
-- **저장장치 고장 예측** (덱스온, 2025–2026): 수집 에이전트, 서버, 모델, 경보를 만들었고 외부 시험기관에서 시스템 시험을 완료했습니다. AUC는 처음 보는 드라이브에서 0.976, 학습 이후 시점에서 0.756입니다.
-- **MAO Studio** (개인, 2026.09–): 구독 중인 AI 코딩 도구를 한 화면에서 쓰는 데스크톱 앱입니다. 규칙과 구조는 제가 정했고 코드는 AI 코딩 도구로 많이 썼습니다.
-
-원격으로 일할 자리를 찾고 있습니다.
+</details>
